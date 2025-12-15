@@ -1,0 +1,40 @@
+Clause: 1. [Confidentiality]  1. NON-DISCLOSURE AGREEMENT (NDA) This Non-Disclosure Agreement ("Agreement") is entered into on 01 January 2025, between ABC Technologies Pvt.
+Risk Level: Low
+Reason: Confidentiality obligation present
+------------------------------------------------------------
+Clause: 2. [Other]  2. Ltd., having its registered office at Mumbai, India ("Disclosing Party") and John Doe, residing at Pune, India ("Receiving Party").
+Risk Level: Low
+Reason: No significant risk detected
+------------------------------------------------------------
+Clause: 3. [Confidentiality]  3. Confidential Information Confidential Information includes all business, technical, and financial information disclosed by the Disclosing Party to the Receiving Party, whether in written, oral, or electronic form.
+Risk Level: Low
+Reason: Confidentiality obligation present
+------------------------------------------------------------
+Clause: 4. [Confidentiality]  4. Obligations of Receiving Party The Receiving Party agrees to keep all Confidential Information strictly confidential and shall not disclose it to any third party without prior written consent.
+Risk Level: Low
+Reason: Confidentiality obligation present
+------------------------------------------------------------
+Clause: 5. [Confidentiality]  5. Exclusions Confidential Information shall not include information that is publicly available or independently developed by the Receiving Party.
+Risk Level: Low
+Reason: Confidentiality obligation present
+------------------------------------------------------------
+Clause: 6. [Obligations]  6. Term This Agreement shall remain in effect for a period of two (2) years from the date of execution.
+Risk Level: Medium
+Reason: Binding obligations detected
+------------------------------------------------------------
+Clause: 7. [Termination]  7. Termination Either party may terminate this Agreement by providing thirty (30) days written notice to the other party.
+Risk Level: Medium
+Reason: Early or easy termination clause detected
+------------------------------------------------------------
+Clause: 8. [Governing Law]  8. This Agreement shall be governed by and construed in accordance with the laws of India.
+Risk Level: Low
+Reason: Governing law clearly defined
+------------------------------------------------------------
+Clause: 9. [Other]  9. IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.
+Risk Level: Low
+Reason: No significant risk detected
+------------------------------------------------------------
+Clause: 10. [Other]  10. Disclosing Party: ABC Technologies Pvt.
+Risk Level: Low
+Reason: No significant risk detected
+------------------------------------------------------------
